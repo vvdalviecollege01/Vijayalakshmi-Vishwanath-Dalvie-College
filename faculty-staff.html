@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Faculty and staff directory of Vijayalakshmi Vishwanath Dalvie Model College, Talere." name="description"/>
+<title>Faculty &amp; Staff | V. V. Dalvie Model College</title>
+<link href="style.css" rel="stylesheet"/>
+<style>
+    .page-hero{background:linear-gradient(110deg,#0c2c4c,#1f6594);color:#fff;padding:58px 0}
+    .page-hero h1{font-size:clamp(30px,4vw,44px);margin:0 0 8px}
+    .page-hero p{color:#e0ebf4;margin:0;max-width:720px}
+    .staff-intro{max-width:850px;margin:0 auto 28px;text-align:center;color:#667789}
+    .staff-groups{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+    .staff-panel{background:#fff;border:1px solid #e2e9ef;border-radius:10px;padding:24px}
+    .staff-panel h2{color:#12365a;margin:0 0 10px;font-size:22px}
+    .staff-panel p{color:#667789;font-size:14px}
+    .staff-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+    .staff-field{background:#f2f6fa;border-radius:6px;padding:10px 12px;font-size:13px}
+    .staff-field b{display:block;color:#12365a}
+    .notice-box{background:#fff8e9;border-left:3px solid #e5ad45;padding:14px 16px;color:#6a5a3d;font-size:13px;margin-top:25px}
+    .staff-table-wrap{overflow-x:auto;margin-top:28px}
+    .staff-table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+    .staff-table th,.staff-table td{padding:12px;border:1px solid #e2e9ef;text-align:left}
+    .staff-table th{background:#12365a;color:#fff}
+    .staff-table td{color:#526477}
+    @media(max-width:700px){.staff-groups{grid-template-columns:1fr}.staff-fields{grid-template-columns:1fr}}
+  
+    .staff-profile-list{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:18px}.staff-profile-card{display:grid;grid-template-columns:220px minmax(0,1fr);gap:26px;align-items:center;width:100%;min-width:0;background:#fff;border:1px solid #d7e2e8;border-radius:14px;padding:22px;margin:0;box-shadow:0 8px 24px rgba(29,65,84,.07)}
+    .staff-profile-photo{width:100%;max-width:220px;aspect-ratio:3/4;object-fit:cover;object-position:center 35%;border-radius:10px;background:#eef4f7}
+    .staff-profile-content h2{margin:0 0 6px;color:#315b73;font-size:25px}
+    .staff-role{font-weight:700;color:#315b73;margin:0 0 14px}
+    .staff-dept-tag{display:inline-block;background:#dce8ed;color:#27495d;border-radius:30px;padding:6px 12px;font-size:13px;font-weight:700;margin-bottom:12px}
+    .staff-qualification{line-height:1.8;color:#526477;margin:8px 0 0}
+    .staff-detail-label{font-weight:700;color:#315b73}
+    @media(max-width:650px){.staff-profile-card{grid-template-columns:1fr}.staff-profile-photo{max-width:210px;margin:0 auto}.staff-profile-content{text-align:center}}
+
+/* Text-only faculty profiles: no placeholder photographs are used. */
+.staff-profile-card.staff-text-card{grid-template-columns:170px minmax(0,1fr);min-height:260px}
+.staff-initials{display:flex;align-items:center;justify-content:center;width:150px;height:150px;margin:auto;border-radius:50%;border:7px solid #fff;outline:3px solid #d4a83b;background:linear-gradient(135deg,#0b347e,#3978bd);color:#fff;font-family:Georgia,serif;font-size:48px;font-weight:700;box-shadow:0 8px 22px rgba(15,48,96,.18)}
+@media(max-width:700px){.staff-profile-card.staff-text-card{grid-template-columns:1fr}.staff-initials{width:120px;height:120px;font-size:38px}}
+
+</style>
+<meta content="#315B73" name="theme-color"/><meta content="light" name="color-scheme"/><meta content="Faculty &amp; Staff | V. V. Dalvie Model College" property="og:title"/><meta content="V. V. Dalvie Model College, Talere, Sindhudurg, Maharashtra." property="og:description"/>
+<style>
+/* Unified wide faculty profile cards inspired by the approved blue-and-white sample */
+.staff-profile-list{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px;width:100%}
+.staff-profile-card{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(190px,260px) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,58px);width:100%;min-width:0;min-height:350px;margin:0;padding:34px 42px;background:#fff;border:2px solid #153f83;border-radius:30px;overflow:hidden;box-shadow:0 10px 28px rgba(15,48,96,.08)}
+.staff-profile-card:before,.staff-profile-card:after{content:"";position:absolute;z-index:-1;pointer-events:none;width:280px;height:105px;background:linear-gradient(110deg,#0b347e 0 43%,#a9d7ff 43% 62%,transparent 62%);opacity:.98}
+.staff-profile-card:before{top:0;left:0;border-bottom-right-radius:100% 100%}
+.staff-profile-card:after{right:0;bottom:0;transform:rotate(180deg);border-bottom-right-radius:100% 100%}
+.staff-profile-photo-wrap{width:100%;max-width:260px;padding:7px;background:#fff;border-radius:24px;box-shadow:0 7px 18px rgba(0,0,0,.17);z-index:1}
+.staff-profile-photo{display:block;width:100%;height:300px;max-width:none;aspect-ratio:auto;object-fit:cover;object-position:center 30%;border:1px solid #dce8f5;border-radius:17px;background:#eef4f7}
+.staff-profile-content{min-width:0;z-index:1;padding:10px 0}
+.staff-kicker{margin:0 0 10px;color:#4679aa;font-size:11px;font-weight:800;letter-spacing:2.2px}
+.staff-profile-content h2{margin:0 0 14px;color:#102f70;font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,3.2vw,44px);line-height:1.12;overflow-wrap:break-word}
+.staff-role{margin:0 0 20px;color:#102f70;font-family:Georgia,'Times New Roman',serif;font-size:clamp(17px,2vw,25px);font-weight:700;line-height:1.35}
+.staff-dept-tag{display:inline-block;margin:0;padding:12px 24px;border-radius:999px;background:#0b347e;color:#fff;font-size:clamp(15px,1.7vw,21px);font-weight:700;line-height:1.25}
+.staff-divider{display:flex;align-items:center;gap:14px;width:100%;max-width:620px;margin:22px 0 14px;color:#123d84}
+.staff-divider:before,.staff-divider:after{content:"";height:3px;flex:1;background:#123d84}
+.staff-divider span{font-size:20px;line-height:1}
+.staff-detail-label{margin:12px 0 2px;color:#244d7c;font-size:14px;font-weight:800}
+.staff-qualification{max-width:720px;margin:5px 0 0;color:#526477;font-size:15px;line-height:1.75;overflow-wrap:anywhere}
+@media(max-width:700px){.staff-profile-card{grid-template-columns:1fr;gap:20px;padding:28px 22px;text-align:center}.staff-profile-photo-wrap{max-width:220px;margin:0 auto}.staff-profile-photo{height:275px}.staff-profile-content{padding:0}.staff-divider{margin:20px auto 14px}.staff-role{margin-bottom:16px}.staff-profile-card:before,.staff-profile-card:after{width:180px;height:70px}}
+</style>
+
+</head>
+<body>
+<div class="topbar"><div class="container topbar-inner">
+<span data-en="A Model Degree College | University of Mumbai" data-mr="मॉडेल पदवी महाविद्यालय | मुंबई विद्यापीठ">A Model Degree College | University of Mumbai</span>
+<div class="top-links"><a data-en="Contact" data-mr="संपर्क" href="index.html#contact">Contact</a><a href="https://muugadmission.samarth.edu.in/" rel="noopener" target="_blank">MU Admission Portal ↗</a></div>
+</div></div>
+<header class="site-header">
+<div class="container brand-row">
+<a class="brand" href="index.html#home">
+<img alt="Vijayalakshmi Vishwanath Dalvie Model College official logo" class="college-logo" src="assets/college-logo.png"/>
+<div>
+<div class="college-name" data-en="VIJAYALAKSHMI VISHWANATH DALVIE MODEL COLLEGE" data-mr="विजयालक्ष्मी विश्वनाथ दळवी मॉडेल कॉलेज">VIJAYALAKSHMI VISHWANATH DALVIE MODEL COLLEGE</div>
+<div class="college-address" data-en="NH 66, A/P Talere, Tal. Kankavli, Dist. Sindhudurg – 416801" data-mr="मुंबई-गोवा महामार्ग क्र. ६६, ता. कणकवली, जि. सिंधुदुर्ग – ४१६८०१">NH 66, A/P Talere, Tal. Kankavli, Dist. Sindhudurg – 416801</div>
+</div>
+</a>
+<div class="header-actions"><button class="lang-toggle" id="languageToggle" type="button">मराठी</button><a class="apply-btn" data-en="Admissions" data-mr="प्रवेश" href="https://muugadmission.samarth.edu.in/" rel="noopener" target="_blank">Admissions</a></div>
+</div>
+<nav class="main-nav"><div class="container nav-inner"><button aria-controls="navLinks" aria-expanded="false" class="menu-toggle" id="menuToggle">☰ <span>Menu</span></button><div class="nav-links" id="navLinks">
+<a href="index.html#home">Home</a>
+<div class="nav-dropdown"><a href="about-college.html">About Us⌄</a><div class="dropdown-menu"><a href="about-college.html">About College</a><a href="principal-message.html">Principal's Message</a><a href="vision-mission.html">Vision &amp; Mission</a><a href="faculty-staff.html">Faculty &amp; Staff</a><a href="facilities.html">Campus Facilities</a></div></div>
+<div class="nav-dropdown"><a href="index.html#academics">Academic⌄</a><div class="dropdown-menu"><a href="index.html#academics">Programmes</a><a href="departments.html">Departments</a><a href="dept-bsc-it.html">B.Sc. IT</a><a href="dept-bms.html">BMS</a><a href="dept-baf.html">BAF</a><a href="dept-bbi.html">BBI</a><a href="dept-bammc.html">BAMMC</a><a href="dept-bcom.html">B.Com</a><a href="notices-downloads.html">Syllabus &amp; Downloads</a></div></div>
+<div class="nav-dropdown"><a href="activities.html">Activities⌄</a><div class="dropdown-menu"><a href="activities.html#cultural">Cultural Activities</a><a href="activities.html#sports">Sports</a><a href="activities.html#nss">NSS &amp; Extension</a><a href="activities.html#events">College Events</a></div></div>
+<a href="examination.html">Examination</a><a href="iqac.html">IQAC</a><a href="research.html">Research</a>
+<div class="nav-dropdown"><a href="student-corner.html">Students⌄</a><div class="dropdown-menu"><a href="student-corner.html">Student Corner</a><a href="student-corner.html#scholarships">Scholarships</a><a href="student-corner.html#career">Career Guidance</a><a href="student-corner.html#grievance">Student Grievance</a><a href="https://muugadmission.samarth.edu.in/" target="_blank" rel="noopener">Admission Portal ↗</a></div></div>
+<a href="login.html">Login</a><a href="incubation.html">Incubation</a><a href="info-corner.html">Info Corner</a><a href="index.html#gallery">Gallery</a><a href="contact.html">Contact Us</a>
+</div></div></nav>
+</header>
+<main>
+<section class="page-hero"><div class="container">
+<p class="eyebrow" data-en="OUR PEOPLE" data-mr="आमचे सहकारी">OUR PEOPLE</p>
+<h1 data-en="Faculty &amp; Staff" data-mr="प्राध्यापक व कर्मचारी">Faculty &amp; Staff</h1>
+<p data-en="Meet the academic and administrative team of the college." data-mr="महाविद्यालयातील शैक्षणिक आणि प्रशासकीय टीमची माहिती.">Meet the academic and administrative team of the college.</p>
+</div></section>
+<section class="section container">
+<p class="staff-intro" data-en="Meet our faculty members and academic team. Profiles are being added as verified details and approved photographs are provided." data-mr="महाविद्यालयातील प्राध्यापक व शैक्षणिक टीमची माहिती येथे दिली आहे. पडताळलेली माहिती व मान्यताप्राप्त छायाचित्रांनुसार प्राध्यापकांची प्रोफाइल येथे दिली जात आहेत.">Meet our faculty members and academic team. Profiles are being added as verified details and approved photographs are provided.</p>
+<div class="staff-groups">
+<article class="staff-panel teaching-panel">
+<h2 data-en="Teaching Staff" data-mr="अध्यापक वर्ग">Teaching Staff</h2>
+<p data-en="Faculty members responsible for teaching, mentoring, research and departmental activities." data-mr="अध्यापन, मार्गदर्शन, संशोधन आणि विभागीय उपक्रमांची जबाबदारी सांभाळणारे प्राध्यापक.">Faculty members responsible for teaching, mentoring, research and departmental activities.</p>
+<div class="staff-profile-list">
+  <article class="staff-profile-card">
+    <div class="staff-profile-photo-wrap"><img alt="Original portrait photograph of Mugdha Atul Kamat" class="staff-profile-photo" src="assets/staff/mugdha-atul-kamat.jpg"/></div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2 data-en="Mugdha Atul Kamat" data-mr="मुग्धा अतुल कामत">Mugdha Atul Kamat</h2>
+      <p class="staff-role" data-en="Head of Department" data-mr="विभागप्रमुख">Head of Department</p>
+      <span class="staff-dept-tag" data-en="B.Com Department" data-mr="बी.कॉम. विभाग">B.Com Department</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label" data-en="Educational Qualifications" data-mr="शैक्षणिक पात्रता">Educational Qualifications</p>
+      <p class="staff-qualification" data-en="M.Com., M.Phil., SET, P.G.D.B.M., G.D.C.&amp;,A, Ph. D. in Accounting and Auditing (pursuing)" data-mr="एम.कॉम., एम.फिल., SET, P.G.D.B.M., G.D.C.&amp;,A; Accounting and Auditing विषयात Ph.D. (प्रगतीपथावर)">M.Com., M.Phil., SET, P.G.D.B.M., G.D.C.&amp;,A, Ph. D. in Accounting and Auditing (pursuing)</p>
+    </div>
+  </article>
+  <article class="staff-profile-card">
+    <div class="staff-profile-photo-wrap"><img alt="Original portrait photograph of Ninad Janardan Dani" class="staff-profile-photo" src="assets/staff/ninad-janardan-dani.jpg"/></div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2 data-en="Mr. Ninad Janardan Dani" data-mr="श्री. निनाद जनार्दन दाणी">Mr. Ninad Janardan Dani</h2>
+      <p class="staff-role" data-en="Head of Department (H.O.D.)" data-mr="विभागप्रमुख (H.O.D.)">Head of Department (H.O.D.)</p>
+      <span class="staff-dept-tag" data-en="Information Technology" data-mr="माहिती तंत्रज्ञान विभाग">Information Technology</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label" data-en="Educational Qualifications" data-mr="शैक्षणिक पात्रता">Educational Qualifications</p>
+      <p class="staff-qualification" data-en="B.Sc. in Information Technology, M.Sc. (Computer Science), NET, Ph.D. in Computer Science (pursuing)" data-mr="बी.एस्सी. (माहिती तंत्रज्ञान), एम.एस्सी. (संगणकशास्त्र), NET, संगणकशास्त्र विषयात Ph.D. (प्रगतीपथावर)">B.Sc. in Information Technology, M.Sc. (Computer Science), NET, Ph.D. in Computer Science (pursuing)</p>
+    </div>
+  </article>
+  <article class="staff-profile-card">
+    <div class="staff-profile-photo-wrap"><img alt="Original portrait photograph of Naresh Nivrutti Shetye" class="staff-profile-photo" src="assets/staff/naresh-nivrutti-shetye.jpg"/></div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2 data-en="Naresh Nivrutti Shetye" data-mr="नरेश निवृत्ती शेट्ये">Naresh Nivrutti Shetye</h2>
+      <p class="staff-role" data-en="Head of Department" data-mr="विभागप्रमुख">Head of Department</p>
+      <span class="staff-dept-tag" data-en="B.Com. (B&amp;I) Department" data-mr="बी.कॉम. (बी&amp;आय.) विभाग">B.Com. (B&amp;I) Department</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label" data-en="Educational Qualifications" data-mr="शैक्षणिक पात्रता">Educational Qualifications</p>
+      <p class="staff-qualification" data-en="M.Com., B.Ed., NET, SET, Ph.D. in Accounting and Auditing (pursuing)" data-mr="एम.कॉम., बी.एड., NET, SET, Accounting and Auditing विषयात Ph.D. (प्रगतीपथावर)">M.Com., B.Ed., NET, SET, Ph.D. in Accounting and Auditing (pursuing)</p>
+    </div>
+  </article>
+  <article class="staff-profile-card">
+    <div class="staff-profile-photo-wrap"><img alt="Original portrait photograph of Vishal Jagannath Bhosale" class="staff-profile-photo" src="assets/staff/vishal-jagannath-bhosale.jpg"/></div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2 data-en="Vishal Jagannath Bhosale" data-mr="विशाल जगन्नाथ भोसले">Vishal Jagannath Bhosale</h2>
+      <p class="staff-role" data-en="Teaching Staff" data-mr="अध्यापक वर्ग">Teaching Staff</p>
+      <span class="staff-dept-tag" data-en="Department details not provided" data-mr="विभागाची माहिती उपलब्ध नाही">Department details not provided</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label" data-en="Educational Qualifications" data-mr="शैक्षणिक पात्रता">Educational Qualifications</p>
+      <p class="staff-qualification" data-en="M.Com., NET, SET, Ph.D. in Accounting and Commerce (Pursuing)" data-mr="एम.कॉम., NET, SET, Accounting and Commerce विषयात Ph.D. (प्रगतीपथावर)">M.Com., NET, SET, Ph.D. in Accounting and Commerce (Pursuing)</p>
+    </div>
+  </article>
+</div>
+</article>
+<article class="staff-panel">
+<h2 data-en="Non-CHB Teaching Staff" data-mr="बिन-CHB अध्यापक वर्ग">Non-CHB Teaching Staff</h2>
+<p data-en="Assistant Professors appointed in the respective academic departments." data-mr="संबंधित शैक्षणिक विभागांमधील सहाय्यक प्राध्यापक.">Assistant Professors appointed in the respective academic departments.</p>
+<p data-en="Non-CHB teaching staff details will be added after confirmation." data-mr="Non-CHB अध्यापक वर्गाची माहिती निश्चित झाल्यानंतर येथे जोडली जाईल.">Non-CHB teaching staff details will be added after confirmation.</p>
+<div class="staff-profile-list"></div>
+</article>
+<article class="staff-panel">
+<h2 data-en="CHB Teaching Staff" data-mr="CHB अध्यापक वर्ग">CHB Teaching Staff</h2>
+<p>Clock Hour Basis (CHB) teaching staff.</p>
+<div class="staff-profile-list">
+  <article class="staff-profile-card staff-text-card">
+    <div class="staff-initials" aria-hidden="true">ST</div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2>Shubham Milind Tambe</h2>
+      <p class="staff-role">CHB</p>
+      <span class="staff-dept-tag">English</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label">Educational Qualifications</p>
+      <p class="staff-qualification">B.A. English, M.A. English</p>
+    </div>
+  </article>
+
+  <article class="staff-profile-card staff-text-card">
+    <div class="staff-initials" aria-hidden="true">SP</div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2>Shraddha Santosh Pise</h2>
+      <p class="staff-role">Assistant Professor</p>
+      <span class="staff-dept-tag">BMS Department</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label">Educational Qualification</p>
+      <p class="staff-qualification">M.Com.</p>
+    </div>
+  </article>
+  <article class="staff-profile-card staff-text-card">
+    <div class="staff-initials" aria-hidden="true">MK</div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2>Mansi Rajendra Kanekar</h2>
+      <p class="staff-role">Assistant Professor</p>
+      <span class="staff-dept-tag">BAMMC Department</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label">Educational Qualification</p>
+      <p class="staff-qualification">M.A. (Journalism)</p>
+    </div>
+  </article>
+  <article class="staff-profile-card staff-text-card">
+    <div class="staff-initials" aria-hidden="true">SM</div>
+    <div class="staff-profile-content">
+      <p class="staff-kicker">FACULTY PROFILE</p>
+      <h2>Sakshi Eknath Moraye</h2>
+      <p class="staff-role">Assistant Professor</p>
+      <span class="staff-dept-tag">BAF &amp; BBI Departments</span>
+      <div class="staff-divider"><span>◆</span></div>
+      <p class="staff-detail-label">Educational Qualification</p>
+      <p class="staff-qualification">M.Com.</p>
+    </div>
+  </article>
+
+</div>
+</article>
+<article class="staff-panel">
+<h2 data-en="Non-Teaching Staff" data-mr="शिक्षकेतर कर्मचारी">Non-Teaching Staff</h2>
+<p data-en="Administrative, library, laboratory and support staff who help the institution function effectively." data-mr="महाविद्यालयाचे कामकाज सुरळीत चालण्यासाठी सहाय्य करणारे प्रशासकीय, ग्रंथालय, प्रयोगशाळा आणि इतर कर्मचारी.">Administrative, library, laboratory and support staff who help the institution function effectively.</p>
+<div class="staff-fields">
+<div class="staff-field"><b data-en="Name" data-mr="नाव">Name</b><span data-en="To be added" data-mr="माहिती जोडायची आहे">To be added</span></div>
+<div class="staff-field"><b data-en="Designation" data-mr="पदनाम">Designation</b><span data-en="To be added" data-mr="माहिती जोडायची आहे">To be added</span></div>
+<div class="staff-field"><b data-en="Section" data-mr="विभाग">Section</b><span data-en="To be added" data-mr="माहिती जोडायची आहे">To be added</span></div>
+<div class="staff-field"><b data-en="Official Contact" data-mr="अधिकृत संपर्क">Official Contact</b><span data-en="If approved" data-mr="मान्यता असल्यास">If approved</span></div>
+</div>
+</article>
+</div>
+<div class="staff-table-wrap">
+<h2 data-en="Staff Directory Format" data-mr="कर्मचारी माहितीचा नमुना">Staff Directory Format</h2>
+<table class="staff-table">
+<thead><tr><th data-en="Sr. No." data-mr="अ. क्र.">Sr. No.</th><th data-en="Name" data-mr="नाव">Name</th><th data-en="Designation" data-mr="पदनाम">Designation</th><th data-en="Department / Section" data-mr="विभाग">Department / Section</th><th data-en="Qualification" data-mr="पात्रता">Qualification</th></tr></thead>
+<tbody><tr><td>1</td><td>Mugdha Atul Kamat</td><td>Head of Department</td><td>B.Com</td><td>M.Com., M.Phil., SET, P.G.D.B.M., G.D.C.&amp;,A, Ph. D. in Accounting and Auditing (pursuing)</td></tr><tr><td>2</td><td>Ninad Janardan Dani</td><td>Head of Department (H.O.D.)</td><td>Information Technology</td><td>B.Sc. in Information Technology, M.Sc. (Computer Science), NET, Ph.D. in Computer Science (pursuing)</td></tr><tr><td>3</td><td>Naresh Nivrutti Shetye</td><td>Head of Department</td><td>B.Com. (B&amp;I)</td><td>M.Com., B.Ed., NET, SET, Ph.D. in Accounting and Auditing (pursuing)</td></tr><tr><td>4</td><td>Shraddha Santosh Pise</td><td>CHB</td><td>BMS</td><td>M.Com.</td></tr><tr><td>5</td><td>Mansi Rajendra Kanekar</td><td>CHB</td><td>BAMMC</td><td>M.A. (Journalism)</td></tr><tr><td>6</td><td>Sakshi Eknath Moraye</td><td>CHB</td><td>BAF, BBI</td><td>M.Com.</td></tr><tr><td>7</td><td>Shubham Milind Tambe</td><td>CHB</td><td>English</td><td>B.A. English, M.A. English</td></tr><tr><td>8</td><td>Vishal Jagannath Bhosale</td><td>Teaching Staff</td><td>Not specified</td><td>M.Com., NET, SET, Ph.D. in Accounting and Commerce (Pursuing)</td></tr></tbody>
+</table>
+</div>
+<div class="notice-box" data-en="Staff information is published based on details supplied for the college website. Please verify the spelling of qualifications and approve the photograph before public release. Personal contact details are not displayed." data-mr="महाविद्यालयाच्या वेबसाइटसाठी उपलब्ध करून दिलेल्या माहितीनुसार कर्मचारी तपशील प्रसिद्ध केले आहेत. पात्रतांची स्पेलिंग तपासून छायाचित्राला प्रसिद्धीपूर्वी मान्यता द्यावी. वैयक्तिक संपर्क तपशील येथे दाखवलेले नाहीत.">Staff information is published based on details supplied for the college website. Please verify the spelling of qualifications and approve the photograph before public release. Personal contact details are not displayed.</div>
+<p style="margin-top:24px"><a class="button" href="index.html" style="background:#12365a;color:white">← <span data-en="Back to Home" data-mr="मुख्यपृष्ठावर परत">Back to Home</span></a></p>
+</section>
+</main>
+<footer><div class="container footer-grid">
+<div><h2>V. V. Dalvie Model College</h2><p>A Model Degree College of the University of Mumbai</p><p>NH 66, A/P Talere, Tal. Kankavli,<br/>Dist. Sindhudurg – 416801, Maharashtra, India.</p></div>
+<div><h3 data-en="Quick Links" data-mr="महत्त्वाच्या लिंक">Quick Links</h3><a data-en="Admissions" data-mr="प्रवेश" href="index.html#admissions">Admissions</a><a data-en="Notices" data-mr="सूचना" href="index.html#notices">Notices</a><a data-en="Departments" data-mr="विभाग" href="departments.html">Departments</a></div>
+<div><h3 data-en="Contact Information" data-mr="संपर्क माहिती">Contact Information</h3><p>Email: <a href="mailto:ssveling@rediffmail.com">ssveling@rediffmail.com</a></p><p>Phone: <a href="tel:+919421235570">+91 9421235570</a></p></div>
+</div><div class="copyright"><div class="container">© <span id="year"></span> Vijayalakshmi Vishwanath Dalvie Model College. All rights reserved.</div></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
