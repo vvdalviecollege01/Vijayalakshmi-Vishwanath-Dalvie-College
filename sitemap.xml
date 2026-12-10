@@ -1,5 +1,4 @@
 
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vvdalviecollege01.github.io/Vijayalakshmi-Vishwanath-Dalvie-College/</loc>
@@ -8,12 +7,12 @@
     <loc>https://vvdalviecollege01.github.io/Vijayalakshmi-Vishwanath-Dalvie-College/about-college.html</loc>
   </url>
   <url>
+    <loc>https://vvdalviecollege01.github.io/Vijayalakshmi-Vishwanath-Dalvie-College/departments.html</loc>
+  </url>
+  <url>
     <loc>https://vvdalviecollege01.github.io/Vijayalakshmi-Vishwanath-Dalvie-College/activities.html</loc>
   </url>
   <url>
     <loc>https://vvdalviecollege01.github.io/Vijayalakshmi-Vishwanath-Dalvie-College/contact.html</loc>
-  </url>
-  <url>
-    <loc>https://vvdalviecollege01.github.io/Vijayalakshmi-Vishwanath-Dalvie-College/departments.html</loc>
   </url>
 </urlset>
