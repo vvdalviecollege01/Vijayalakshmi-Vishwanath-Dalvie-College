@@ -467,3 +467,45 @@ footer{background:#173b55}
     box-sizing: border-box;
   }
 }
+
+/* FULL IMAGE ADMISSION POPUP */
+.admission-image-poster {
+  position: relative;
+  z-index: 2;
+  width: min(1450px, 96vw);
+  max-height: 96vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admission-image-poster img {
+  display: block;
+  width: 100%;
+  max-height: 94vh;
+  object-fit: contain;
+}
+
+.admission-banner-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 7%;
+  height: 9%;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .admission-image-poster {
+    width: 100%;
+    max-height: 97vh;
+  }
+
+  .admission-image-poster img {
+    max-height: 96vh;
+    width: 100%;
+  }
+}
+
