@@ -361,3 +361,109 @@ footer{background:#173b55}
     visibility: visible !important;
     opacity: 1 !important;
 }
+
+/* ADMISSION POPUP DESIGN */
+
+.admission-popup-card {
+  position: relative;
+  z-index: 2;
+  width: min(950px, 96vw);
+  max-height: 94vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.45);
+  text-align: center;
+}
+
+.admission-popup-photo {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.admission-popup-content {
+  padding: 25px 20px 30px;
+}
+
+.admission-popup-tag {
+  color: #b38732;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.admission-popup-content h1 {
+  color: #173b55;
+  font-size: clamp(23px, 4vw, 36px);
+  line-height: 1.3;
+}
+
+.admission-popup-content h2 {
+  color: #315b73;
+}
+
+.admission-popup-affiliation,
+.admission-popup-university {
+  color: #555;
+}
+
+.admission-popup-message {
+  color: #173b55;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 22px 0;
+}
+
+.admission-popup-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.admission-apply-button,
+.admission-continue-button {
+  display: inline-block;
+  padding: 14px 27px;
+  border: none;
+  border-radius: 8px;
+  background: #173b55;
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.admission-continue-button {
+  background: #b38732;
+}
+
+.admission-popup-contact {
+  margin-top: 25px;
+  color: #555;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .admission-popup-photo {
+    height: 190px;
+  }
+
+  .admission-popup-content {
+    padding: 18px 12px 22px;
+  }
+
+  .admission-popup-buttons {
+    flex-direction: column;
+  }
+
+  .admission-popup-buttons a,
+  .admission-popup-buttons button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
