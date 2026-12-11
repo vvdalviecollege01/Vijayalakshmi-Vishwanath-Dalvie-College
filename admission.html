@@ -4,456 +4,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Admissions Open 2026-27 | Vijayalakshmi Vishwanath Dalvie College</title>
+<title>Admissions Open 2026-27 | VVD College</title>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-
-body{
- font-family:Arial,Helvetica,sans-serif;
- background:#edf2f8;
- color:#172b46;
- line-height:1.5;
-}
-
-.poster{
- max-width:1150px;
- margin:25px auto;
- background:white;
- padding:25px;
- border:8px solid #e1e7ef;
- box-shadow:0 8px 30px #0002;
-}
-
-.top{
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:15px;
- border-bottom:3px solid #123d70;
- padding-bottom:15px;
-}
-
-.college-logo{
- width:90px;
- height:90px;
- object-fit:contain;
-}
-
-.heading{
- text-align:center;
- flex:1;
-}
-
-.heading .funding{
- font-size:14px;
- font-weight:bold;
-}
-
-.heading h1{
- font-family:Georgia,serif;
- font-size:30px;
- color:#123d70;
- line-height:1.2;
- margin:7px 0;
-}
-
-.marathi{
- font-size:21px;
- font-weight:bold;
- color:#a32323;
-}
-
-.address{
- font-size:14px;
- font-weight:bold;
-}
-
-.constituent{
- display:inline-block;
- margin-top:7px;
- padding:5px 18px;
- border-radius:25px;
- background:#123d70;
- color:white;
- font-size:13px;
-}
-
-.badge{
- background:#123d70;
- color:white;
- border-radius:50%;
- width:85px;
- height:85px;
- display:flex;
- align-items:center;
- justify-content:center;
- text-align:center;
- font-size:13px;
- font-weight:bold;
-}
-
-.hero{
- margin-top:20px;
- padding:35px 15px;
- text-align:center;
- color:white;
- background:linear-gradient(120deg,#082b59,#087eaa);
- border-radius:14px;
-}
-
-.hero h2{
- font-size:48px;
- line-height:1.15;
-}
-
-.hero .year{
- font-size:35px;
- font-weight:bold;
- color:#ffd166;
-}
-
-.hero h3{
- font-family:Georgia,serif;
- font-size:24px;
- margin-top:12px;
-}
-
-.hero p{
- margin-top:8px;
- font-size:16px;
-}
-
-.section-heading{
- margin:22px 0 15px;
- padding:10px;
- background:#123d70;
- color:white;
- text-align:center;
- font-size:24px;
- border-radius:7px;
-}
-
-.courses{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:12px;
-}
-
-.course{
- border:2px solid #d8e1eb;
- border-radius:12px;
- padding:18px 12px;
- text-align:center;
- background:#f8fbff;
-}
-
-.course h3{
- font-size:23px;
- color:#123d70;
- margin-bottom:5px;
-}
-
-.course p{
- font-size:15px;
- font-weight:bold;
-}
-
-.course .eligibility{
- font-size:13px;
- font-weight:normal;
- margin-top:9px;
-}
-
-.fee-area{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:15px;
- margin-top:22px;
-}
-
-.fee-box{
- border:2px solid #123d70;
- border-radius:12px;
- overflow:hidden;
-}
-
-.fee-box h2{
- background:#123d70;
- color:white;
- padding:12px;
- text-align:center;
-}
-
-.fee-row{
- padding:13px;
- border-bottom:1px solid #d8e1eb;
- text-align:center;
-}
-
-.fee-row:last-child{border-bottom:0}
-
-.fee-row strong{
- display:block;
- font-size:18px;
- color:#123d70;
-}
-
-.amount{
- font-size:17px;
- font-weight:bold;
- color:#087eaa;
-}
-
-.fee-note{
- padding:10px;
- text-align:center;
- font-size:12px;
- background:#fff5d8;
-}
-
-.scholarship{
- margin-top:20px;
- padding:20px;
- text-align:center;
- border:2px solid #123d70;
- border-radius:12px;
- background:#f4f8fd;
-}
-
-.scholarship h2{
- color:#123d70;
- font-size:22px;
-}
-
-.scholarship p{
- font-size:15px;
- margin-top:5px;
-}
-
-.apply{
- margin-top:20px;
- padding:24px;
- text-align:center;
- color:white;
- background:#087eaa;
- border-radius:14px;
-}
-
-.apply h2{
- font-size:27px;
-}
-
-.apply a{
- display:inline-block;
- margin-top:12px;
- padding:14px 25px;
- border-radius:8px;
- background:#ffd166;
- color:#142b49;
- text-decoration:none;
- font-size:18px;
- font-weight:bold;
-}
-
-.apply a:hover{
- background:white;
-}
-
-.footer{
- margin-top:20px;
- padding:15px;
- background:#09274b;
- color:white;
- text-align:center;
- font-family:Georgia,serif;
- font-size:19px;
-}
-
-@media(max-width:750px){
- .top{flex-wrap:wrap;justify-content:center}
- .heading{min-width:100%}
- .heading h1{font-size:23px}
+body{font-family:Arial,sans-serif;background:#e9edf2;color:#222}
+.poster{max-width:1100px;margin:20px auto;background:#fff;padding:22px;border:5px solid #d6d6d6}
+.header{display:grid;grid-template-columns:100px 1fr 100px;align-items:center;text-align:center;gap:12px}
+.header img{width:90px;height:90px;object-fit:contain}
+.header .university{font-weight:bold;font-size:13px}
+.header h1{font-family:Georgia,serif;font-size:29px;color:#172d49;margin:5px 0}
+.header .marathi{font-size:20px;font-weight:bold;color:#9b2424}
+.header .address{font-size:14px;font-weight:bold}
+.header .constituent{display:inline-block;background:#333;color:#fff;padding:6px 18px;border-radius:20px;margin-top:7px;font-size:13px}
+.seal{background:#333;color:white;border-radius:50%;width:85px;height:85px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:bold;font-size:13px}
+.campus{margin-top:15px;min-height:220px;background:#e3e8ed;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.campus img{width:100%;height:250px;object-fit:cover}
+.hero{background:#172d49;color:#fff;text-align:center;padding:22px 10px}
+.hero h2{font-size:43px;font-style:italic}
+.hero .year{font-size:38px;font-weight:bold;color:#ffda75}
+.hero h3{font-family:Georgia,serif;font-size:24px;margin-top:8px}
+.bar{background:#333;color:#fff;text-align:center;padding:12px;font-size:23px;font-weight:bold;margin:16px 0 10px}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.course{border:1px solid #aaa;border-radius:12px;padding:16px 10px;text-align:center;min-height:135px}
+.course h3{font-size:21px;margin-bottom:5px}
+.course p{font-size:14px;font-weight:bold}
+.course .eligibility{font-size:13px;font-weight:normal;margin-top:9px}
+.fee-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fee-box{border:1px solid #aaa;border-radius:10px;overflow:hidden}
+.fee-box h3{background:#333;color:#fff;text-align:center;padding:10px;font-size:21px}
+.fee-box p{padding:10px;text-align:center;border-bottom:1px solid #ddd;font-weight:bold}
+.fee-box p:last-child{border-bottom:0}
+.amount{color:#a32323;font-size:19px}
+.scholarship{border:2px solid #777;border-radius:20px;text-align:center;padding:18px;margin-top:15px}
+.scholarship h2{font-size:22px}
+.apply{background:#333;color:white;border-radius:30px;padding:23px;text-align:center;margin-top:15px}
+.apply h2{font-size:23px}
+.apply a{display:inline-block;background:#ffda75;color:#222;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:25px;margin-top:12px}
+.footer{background:#222;color:white;text-align:center;padding:18px;margin-top:15px;font-family:Georgia,serif;font-size:20px}
+@media(max-width:700px){
+ .header{grid-template-columns:65px 1fr 65px;gap:5px}
+ .header img{width:60px;height:60px}
+ .header h1{font-size:19px}
+ .header .marathi{font-size:16px}
+ .seal{width:60px;height:60px;font-size:10px}
  .courses{grid-template-columns:repeat(2,1fr)}
- .fee-area{grid-template-columns:1fr}
- .hero h2{font-size:34px}
+ .hero h2{font-size:30px}
  .hero .year{font-size:28px}
+ .fee-grid{grid-template-columns:1fr}
 }
-
-@media(max-width:450px){
+@media(max-width:430px){
  .courses{grid-template-columns:1fr}
- .poster{padding:12px}
- .course h3{font-size:21px}
+ .poster{padding:10px}
 }
 </style>
 </head>
 
 <body>
-
 <div class="poster">
 
- <!-- COLLEGE HEADER -->
- <header class="top">
+<!-- COLLEGE NAME -->
+<header class="header">
+ <img src="college-logo.png" alt="University or college logo">
 
-  <img class="college-logo"
-       src="college-logo.png"
-       alt="College Logo">
+ <div>
+  <p class="university">RUSA & Government of Maharashtra Funded Model Degree College</p>
+  <h1>Vijayalakshmi Vishwanath Dalvie Model College</h1>
+  <p class="marathi">स्वायत्त घटक महाविद्यालय</p>
+  <p class="address">Talere, Tal. Kankavli, Dist. Sindhudurg – 416801, Maharashtra</p>
+  <span class="constituent">A Constituent College of the University of Mumbai</span>
+ </div>
 
-  <div class="heading">
-   <p class="funding">
-    RUSA & Government of Maharashtra Funded Model Degree College
-   </p>
+ <div class="seal">मुंबई<br>विद्यापीठ<br>संलग्न</div>
+</header>
 
-   <h1>Vijayalakshmi Vishwanath Dalvie Model College</h1>
-
-   <p class="marathi">स्वायत्त घटक महाविद्यालय</p>
-
-   <p class="address">
-    Talere, Tal. Kankavli, Dist. Sindhudurg – 416801, Maharashtra
-   </p>
-
-   <span class="constituent">
-    A Constituent College of the University of Mumbai
-   </span>
-  </div>
-
-  <div class="badge">
-   मुंबई<br>विद्यापीठ<br>संलग्न
-  </div>
-
- </header>
-
- <!-- ADMISSION BANNER -->
- <section class="hero">
-  <h2>Hurry Up!</h2>
-  <h2>Admissions Open</h2>
-  <div class="year">2026 – 27</div>
-  <h3>Build Your Future with Us...</h3>
-  <p>Excellent Education • Holistic Development • Bright Career</p>
- </section>
-
- <!-- COURSES -->
- <h2 class="section-heading">🎓 Programmes Offered & Eligibility</h2>
-
- <section class="courses">
-
-  <div class="course">
-   <h3>B.M.S.</h3>
-   <p>Bachelor of Management Studies</p>
-   <p class="eligibility">
-    HSC Arts / Science / Commerce<br>
-    + Minimum 45% marks
-   </p>
-  </div>
-
-  <div class="course">
-   <h3>B.A.M.M.C.</h3>
-   <p>Bachelor of Arts in Multimedia & Mass Communication</p>
-   <p class="eligibility">
-    HSC Arts / Science / Commerce<br>
-    + Minimum 45% marks
-   </p>
-  </div>
-
-  <div class="course">
-   <h3>B.Com. (B.B.I.)</h3>
-   <p>Bachelor of Commerce in Banking & Insurance</p>
-   <p class="eligibility">
-    HSC Arts / Science / Commerce<br>
-    + Minimum 45% marks
-   </p>
-  </div>
-
-  <div class="course">
-   <h3>B.A.F.</h3>
-   <p>Accounting & Finance</p>
-   <p class="eligibility">
-    HSC Arts / Science / Commerce<br>
-    + Minimum 45% marks
-   </p>
-  </div>
-
-  <div class="course">
-   <h3>B.Com.</h3>
-   <p>Bachelor of Commerce</p>
-   <p class="eligibility">
-    HSC Arts / Science / Commerce<br>
-    + Minimum 45% marks
-   </p>
-  </div>
-
-  <div class="course">
-   <h3>B.Sc. IT</h3>
-   <p>Bachelor of Science in Information Technology</p>
-   <p class="eligibility">
-    HSC Science<br>
-    + Minimum 45% marks
-   </p>
-  </div>
-
- </section>
-
- <!-- FEES -->
- <section class="fee-area">
-
-  <div class="fee-box">
-   <h2>₹ B.Sc. IT Fees</h2>
-
-   <div class="fee-row">
-    <strong>General</strong>
-    <span class="amount">₹6,500</span>
-   </div>
-
-   <div class="fee-row">
-    <strong>SC / ST</strong>
-    <span class="amount">₹500</span>
-   </div>
-  </div>
-
-  <div class="fee-box">
-   <h2>₹ All Other Courses</h2>
-
-   <div class="fee-row">
-    <strong>General</strong>
-    <span class="amount">₹5,200</span>
-   </div>
-
-   <div class="fee-row">
-    <strong>SC / ST</strong>
-    <span class="amount">₹500</span>
-   </div>
-  </div>
-
- </section>
-
- <p class="fee-note">
-  Fees may change as per University rules.
- </p>
-
- <!-- SCHOLARSHIPS -->
- <section class="scholarship">
-  <h2>State Government, Central Government and University Scholarship Schemes Available</h2>
-  <p>Eligible students can apply for applicable scholarship schemes as per government and university rules.</p>
- </section>
-
- <!-- ONLINE ADMISSION -->
- <section class="apply">
-  <h2>Apply Online for Admission</h2>
-  <p>Take the first step towards your bright future!</p>
-
-  <a href="YOUR_GOOGLE_FORM_LINK_HERE"
-     target="_blank"
-     rel="noopener">
-    Apply Now – Google Form
-  </a>
- </section>
-
- <!-- FOOTER -->
- <footer class="footer">
-  Excellent Education • Holistic Development • Bright Career
- </footer>
-
+<!-- COLLEGE BUILDING PHOTO -->
+<div class="campus">
+ <img src="college-building.jpg" alt="Vijayalakshmi Vishwanath Dalvie College Building">
 </div>
 
+<!-- ADMISSION BANNER -->
+<section class="hero">
+ <h2>Hurry Up!</h2>
+ <h2>Admissions Open</h2>
+ <p class="year">2026 – 27</p>
+ <h3>Build Your Future with Us...</h3>
+</section>
+
+<!-- PROGRAMMES -->
+<h2 class="bar">Programmes Offered & Eligibility</h2>
+
+<section class="courses">
+
+ <div class="course">
+  <h3>B.M.S.</h3>
+  <p>Bachelor of Management Studies</p>
+  <p class="eligibility">HSC Arts / Science / Commerce<br>+ Minimum 45% marks</p>
+ </div>
+
+ <div class="course">
+  <h3>B.A.M.M.C.</h3>
+  <p>Bachelor of Arts in Multimedia<br>& Mass Communication</p>
+  <p class="eligibility">HSC Arts / Science / Commerce<br>+ Minimum 45% marks</p>
+ </div>
+
+ <div class="course">
+  <h3>B.Com. (B.B.I.)</h3>
+  <p>Bachelor of Commerce<br>in Banking & Insurance</p>
+  <p class="eligibility">HSC Arts / Science / Commerce<br>+ Minimum 45% marks</p>
+ </div>
+
+ <div class="course">
+  <h3>B.A.F.</h3>
+  <p>Accounting & Finance</p>
+  <p class="eligibility">HSC Arts / Science / Commerce<br>+ Minimum 45% marks</p>
+ </div>
+
+ <div class="course">
+  <h3>B.Com.</h3>
+  <p>Bachelor of Commerce</p>
+  <p class="eligibility">HSC Arts / Science / Commerce<br>+ Minimum 45% marks</p>
+ </div>
+
+ <div class="course">
+  <h3>B.Sc. IT</h3>
+  <p>Bachelor of Science in Information Technology</p>
+  <p class="eligibility">HSC Science + Minimum 45% marks</p>
+ </div>
+
+</section>
+
+<!-- FEES -->
+<h2 class="bar">₹ Fees</h2>
+<p style="text-align:center;font-weight:bold;margin-bottom:10px">
+Fees may change as per University rules.
+</p>
+
+<section class="fee-grid">
+ <div class="fee-box">
+  <h3>B.Sc. IT</h3>
+  <p>General: <span class="amount">₹6,500</span></p>
+  <p>SC / ST: <span class="amount">₹500</span></p>
+ </div>
+
+ <div class="fee-box">
+  <h3>All Other Courses</h3>
+  <p>General: <span class="amount">₹5,200</span></p>
+  <p>SC / ST: <span class="amount">₹500</span></p>
+ </div>
+</section>
+
+<!-- SCHOLARSHIPS -->
+<section class="scholarship">
+ <h2>State Government, Central Government and<br>
+ University Scholarship Schemes Available</h2>
+</section>
+
+<!-- ONLINE ADMISSION -->
+<section class="apply">
+ <h2>Apply Online for Admission</h2>
+ <p>Start your admission process for 2026–27.</p>
+ <a href="YOUR_GOOGLE_FORM_LINK_HERE" target="_blank" rel="noopener">
+  Apply Online – Google Form Link
+ </a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+ Excellent Education • Holistic Development • Bright Career
+</footer>
+
+</div>
 </body>
 </html>
